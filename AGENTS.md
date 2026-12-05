@@ -27,6 +27,9 @@ This document is the organization-wide baseline for AI-assisted development. Rep
 - Public entries describe actual user-visible features, improvements, fixes or other relevant changes. Do not invent availability, dates, results or versions. Exclude private issues/links, credentials, personal data, sensitive security details, internal infrastructure topology and non-public source material.
 - Publish customer-facing changelog entries only after the intended production revision or distributable artifact is verified available. Preview deployment, a merged commit or a created GitHub release alone is not sufficient.
 - Import release records idempotently using a stable source identity. Retries must not create duplicate public entries; routine internal changes do not require a public entry. Keep private operational metadata separate from public responses.
+- Maintain at most one public changelog entry for each UTC calendar day that has verified public changes. Update that day's existing entry when additional qualifying changes arrive; do not create one entry per pull request or publish empty days.
+- Derive daily entries from merged pull requests, Directus-authored changes, and verified rollout evidence. Distinguish proposed, merged, deployed, preview-verified, and production-verified work; never promote a weaker state into a stronger public claim.
+- Prepare changelog changes on a focused branch and open or update a pull request for review. Do not merge the changelog pull request automatically.
 
 ## Secrets and access
 

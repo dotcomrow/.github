@@ -2,13 +2,143 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "website-preview-daily-0-4-0-000020261205",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.4.0",
+      "title": "Legal pages and live status framework arrive",
+      "summary": "The preview website now includes complete legal pages, a configurable system-status experience, and fresher server-rendered content.",
+      "released_at": "2026-12-05T18:12:51Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Privacy Policy and Terms of Service",
+          "description": "Visitors can now review the preview site's Privacy Policy and Terms of Service through pages managed entirely in the CMS."
+        },
+        {
+          "type_key": "feature",
+          "title": "Configurable System Status page",
+          "description": "The new Status page is ready to present grouped systems, multiple health sources, public maintenance notices, and release-channel-specific configuration once systems are published."
+        },
+        {
+          "type_key": "fix",
+          "title": "Live server-rendered pages bypass caches",
+          "description": "Pages that resolve request-time CMS functions now use no-store browser and CDN behavior so transient or personalized results are not reused."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Private CMS content stays private",
+          "description": "Page copy and other authored records now remain in Directus and its backups instead of being duplicated in the public infrastructure repository."
+        }
+      ]
+    },
+    {
+      "slug": "website-preview-daily-0-3-1-000020261204",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.3.1",
+      "title": "Enrollment stays consistent from the first render",
+      "summary": "The preview participation experience now preserves verified enrollment state through server rendering, page loading, and client startup.",
+      "released_at": "2026-12-04T20:40:50Z",
+      "changes": [
+        {
+          "type_key": "fix",
+          "title": "No signup-form flash for enrolled visitors",
+          "description": "Server-resolved enrollment remains authoritative while the participation module and notification state initialize in the browser."
+        },
+        {
+          "type_key": "fix",
+          "title": "Request-specific pages avoid the offline page cache",
+          "description": "Page documents and server-component responses that depend on browser identity are loaded from the network instead of an older anonymous PWA response."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Enrollment identity reaches the full request path",
+          "description": "The preview GraphQL path now preserves the browser's enrollment proof when resolving the initial server-rendered state."
+        }
+      ]
+    },
+    {
+      "slug": "website-preview-daily-0-3-0-000020261203",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.3.0",
+      "title": "Shared server functions and unified enrollment",
+      "summary": "The preview site can now evolve server-rendered data functions independently while using one verified enrollment flow for waitlist, updates, and notifications.",
+      "released_at": "2026-12-03T22:13:34Z",
+      "changes": [
+        {
+          "type_key": "improvement",
+          "title": "Server functions can ship independently",
+          "description": "Products, updates, changelog, enrollment, and future server functions now run through a shared private runtime without requiring a new shell release for every function."
+        },
+        {
+          "type_key": "feature",
+          "title": "Unified waitlist and update enrollment",
+          "description": "A verified email now activates waitlist, updates, and routine notification membership through one coordinated flow."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Enrollment state begins on the server",
+          "description": "Participation boxes can render pending or enrolled state in the initial page response instead of waiting for a client-only lookup."
+        }
+      ]
+    },
+    {
+      "slug": "website-preview-daily-0-2-0-000020261202",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.2.0",
+      "title": "Homepage products now use live CMS data",
+      "summary": "The preview homepage product experience now comes from the managed product catalog instead of hardcoded page content.",
+      "released_at": "2026-12-02T19:15:25Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Live product catalog on the homepage",
+          "description": "Product cards are resolved server-side from Directus so product details can be maintained without changing the page implementation."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Product imagery is managed in Directus",
+          "description": "The SnapSpot map image is now a managed CMS asset, and the legacy external image fallback has been retired."
+        },
+        {
+          "type_key": "fix",
+          "title": "Reliable preview content refreshes",
+          "description": "The CMS cache purge path now handles literal cache prefixes safely when refreshing updated preview content."
+        }
+      ]
+    },
+    {
+      "slug": "website-preview-daily-0-1-1-000020261130",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.1.1",
+      "title": "Participation forms connect to the CRM workflow",
+      "summary": "The preview participation pages now submit waitlist, subscription, feedback, and contact requests through the shared CRM-backed service.",
+      "released_at": "2026-11-30T00:54:38Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "CRM-backed participation requests",
+          "description": "Waitlist, updates, feedback, and contact submissions now use one provider-neutral service connected to the configured CRM."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Preview submissions remain identifiable",
+          "description": "Participation requests carry their release channel so preview activity can remain separate from production activity."
+        }
+      ]
+    },
+    {
       "slug": "website-preview-changelog-0-1-0-000020261129",
       "product_key": "website",
       "product_label": "Suncoast Systems Website",
       "version": "0.1.0",
       "title": "Changelog preview is available",
       "summary": "The preview website now includes a live changelog backed by the shared GitHub release feed.",
-      "released_at": "2026-11-29T00:59:30Z",
+      "released_at": "2026-11-29T22:02:50Z",
       "changes": [
         {
           "type_key": "feature",
@@ -19,6 +149,16 @@
           "type_key": "improvement",
           "title": "Filter, search, and paginate releases",
           "description": "Visitors can filter by change type or product, search release content, and move through paginated results."
+        },
+        {
+          "type_key": "feature",
+          "title": "Authenticated Community discussions",
+          "description": "Signed-in preview visitors can create discussions and replies through the Suncoast Community interface."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Preview Community content stays isolated",
+          "description": "Preview discussions and channels are tagged and excluded from the production experience."
         }
       ]
     }
