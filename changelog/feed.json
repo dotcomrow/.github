@@ -29,6 +29,11 @@
           "type_key": "improvement",
           "title": "Private CMS content stays private",
           "description": "Page copy and other authored records now remain in Directus and its backups instead of being duplicated in the public infrastructure repository."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Browse the preview changelog by release day",
+          "description": "Changelog pagination was updated in preview to show up to 10 release days per page and keep all changes from the same day together."
         }
       ]
     },
