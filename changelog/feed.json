@@ -2,6 +2,32 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "website-preview-daily-0-5-0-000020261211",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.5.0",
+      "title": "Explore Suncoast Signal on the preview website",
+      "summary": "The preview site now has a product catalog, a closer look at Suncoast Signal, and a refreshed homepage with the latest studio updates.",
+      "released_at": "2026-12-11T23:59:59Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Browse the product catalog",
+          "description": "Open the Products page to explore Suncoast applications and jump directly to Signal's product page."
+        },
+        {
+          "type_key": "feature",
+          "title": "See how Signal works",
+          "description": "The Signal page shows a sample research workflow and a workspace screenshot, with a link to get launch updates."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Find products and updates from the homepage",
+          "description": "The preview homepage features Signal, current project status, and recent studio updates. Tighter spacing and a consistent background make the page easier to scan on mobile."
+        }
+      ]
+    },
+    {
       "slug": "website-preview-daily-0-4-0-000020261205",
       "product_key": "website",
       "product_label": "Suncoast Systems Website",
