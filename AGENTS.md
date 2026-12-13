@@ -39,12 +39,14 @@ This document is the organization-wide baseline for AI-assisted development. Rep
 - Do not place secret values in ConfigMaps, manifests, build metadata, public release notes or client-side artifacts. Treat CI and infrastructure credentials as separate from runtime Kubernetes Secret delivery.
 - Read-only learning access must be separately designed and verified with least privilege, not inferred from a generic read-only role. Do not grant access to Secrets, privileged execution, credentials, private customer content or sensitive diagnostic surfaces. Test the effective authorization of the intended identity before enabling access.
 
-## Updates to open pages
+## App and service communication
 
-- Deliver server-originated events that occur after the initial page load through the existing shared platform GraphQL WebSocket for every Suncoast app and page. This includes notifications, data changes, and progress or results from background operations.
+- After initial page load, use the existing shared platform GraphQL WebSocket for app data requests, command submissions and responses, notifications, and other server-originated updates across every Suncoast app and page.
 - Reuse the shared client and its authorized connection scope. Shell-hosted features use the shell-provided subscription API. Register subscriptions with the shared transport and release them when their page or component closes.
-- Use the initial render and explicit user requests for snapshots or command submission. Subscribe on the shared transport for later results and unsolicited updates. Use the shared reconnect flow to recover current state and deduplicate events. Keep background polling, app-specific sockets, and separate streaming channels out of the delivery path.
+- Load the initial snapshot through the page renderer. Subscribe on the shared transport for later results and unsolicited updates. Use the shared reconnect flow to recover current state and deduplicate events. Keep background polling, app-specific sockets, and separate streaming channels out of the delivery path.
 - Verify delivery to an already-open page, authorization for the intended audience, and recovery after reconnect when adding or changing an event path.
+- Route GraphQL work dispatched to backend services through the existing async Kafka bridge. Follow its request publisher, durable outbox, worker consumer, and correlated response writer patterns. Deliver progress and results through the shared GraphQL subscription path. [GraphQL async bridge](https://github.com/dotcomrow/k8s-graphql-server/blob/prod/README.md#async-kafka-bridge)
+- Use Kafka for all new application-level communication between backend services. Reuse the established producer, consumer, and reply patterns, including versioned messages, scoped routes, idempotent handling, and bounded retries. Plan migration of existing direct service calls as their workflows are updated.
 
 ## Repository-local standards
 
