@@ -39,6 +39,13 @@ This document is the organization-wide baseline for AI-assisted development. Rep
 - Do not place secret values in ConfigMaps, manifests, build metadata, public release notes or client-side artifacts. Treat CI and infrastructure credentials as separate from runtime Kubernetes Secret delivery.
 - Read-only learning access must be separately designed and verified with least privilege, not inferred from a generic read-only role. Do not grant access to Secrets, privileged execution, credentials, private customer content or sensitive diagnostic surfaces. Test the effective authorization of the intended identity before enabling access.
 
+## Updates to open pages
+
+- Deliver server-originated events that occur after the initial page load through the existing shared platform GraphQL WebSocket for every Suncoast app and page. This includes notifications, data changes, and progress or results from background operations.
+- Reuse the shared client and its authorized connection scope. Shell-hosted features use the shell-provided subscription API. Register subscriptions with the shared transport and release them when their page or component closes.
+- Use the initial render and explicit user requests for snapshots or command submission. Subscribe on the shared transport for later results and unsolicited updates. Use the shared reconnect flow to recover current state and deduplicate events. Keep background polling, app-specific sockets, and separate streaming channels out of the delivery path.
+- Verify delivery to an already-open page, authorization for the intended audience, and recovery after reconnect when adding or changing an event path.
+
 ## Repository-local standards
 
 Preserve existing GitOps, infrastructure provisioning, database migration, testing, transport and security contracts. Add repository-specific instructions and exceptions instead of replacing them. Do not introduce duplicate services or alternate deployment paths without reviewing the existing implementation.
