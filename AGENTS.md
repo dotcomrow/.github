@@ -47,6 +47,7 @@ This document is the organization-wide baseline for AI-assisted development. Rep
 - Verify delivery to an already-open page, authorization for the intended audience, and recovery after reconnect when adding or changing an event path.
 - Route GraphQL work dispatched to backend services through the existing async Kafka bridge. Follow its request publisher, durable outbox, worker consumer, and correlated response writer patterns. Deliver progress and results through the shared GraphQL subscription path. [GraphQL async bridge](https://github.com/dotcomrow/k8s-graphql-server/blob/prod/README.md#async-kafka-bridge)
 - Use Kafka for all new application-level communication between backend services. Reuse the established producer, consumer, and reply patterns, including versioned messages, scoped routes, idempotent handling, and bounded retries. Plan migration of existing direct service calls as their workflows are updated.
+- Route all application calls to OpenWebUI through Kafka, including existing integrations. Cover generation, transcription, identity, chat history, and cleanup. Direct Redis cache access uses the cache interface.
 
 ## Repository-local standards
 
