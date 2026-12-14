@@ -2,6 +2,22 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "signal-daily-000020261213",
+      "product_key": "signal",
+      "product_label": "Suncoast Signal",
+      "version": "0.1.0",
+      "title": "Signal questions finish with cited answers",
+      "summary": "Signal fixes a case where a research question could stay queued without returning an answer.",
+      "released_at": "2026-12-14T00:10:51Z",
+      "changes": [
+        {
+          "type_key": "fix",
+          "title": "Research questions return an answer",
+          "description": "Affected questions now complete in Research Answers. Completed answers and their source citations are saved in your research history."
+        }
+      ]
+    },
+    {
       "slug": "website-preview-daily-0-5-0-000020261211",
       "product_key": "website",
       "product_label": "Suncoast Systems Website",
