@@ -2,6 +2,22 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "website-preview-daily-0-5-1-000020261214",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.5.1",
+      "title": "Update articles show your subscription status",
+      "summary": "The Updates articles on the preview website now show the right signup box from the first load.",
+      "released_at": "2026-12-15T04:41:31Z",
+      "changes": [
+        {
+          "type_key": "fix",
+          "title": "Subscription status on preview articles",
+          "description": "If your subscription is confirmed, an Updates article shows that you’re registered as soon as it loads. Visitors who haven’t subscribed can still sign up from the article."
+        }
+      ]
+    },
+    {
       "slug": "signal-daily-000020261213",
       "product_key": "signal",
       "product_label": "Suncoast Signal",
