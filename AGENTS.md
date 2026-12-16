@@ -29,7 +29,9 @@ This document is the organization-wide baseline for AI-assisted development. Rep
 - Import release records idempotently using a stable source identity. Retries must not create duplicate public entries; routine internal changes do not require a public entry. Keep private operational metadata separate from public responses.
 - Maintain at most one public changelog entry for each UTC calendar day that has verified public changes. Update that day's existing entry when additional qualifying changes arrive; do not create one entry per pull request or publish empty days.
 - Derive daily entries from merged pull requests, Directus-authored changes, and verified rollout evidence. Distinguish proposed, merged, deployed, preview-verified, and production-verified work; never promote a weaker state into a stronger public claim.
-- Prepare changelog changes on a focused branch and open or update a pull request for review. Do not merge the changelog pull request automatically.
+- Prepare changelog changes on a focused branch and open or update a pull request for review. Manual review and merge apply by default.
+- The scheduled Suncoast Systems daily publisher may merge its own `codex/changelog-YYYY-MM-DD` pull request into `dotcomrow/.github` `main` when the complete diff is limited to customer-facing changelog text and release metadata in `changelog/feed.json`. Before merging, validate schema version 1, the shared parser when available, unique slugs, one entry per UTC release date, and newest-first ordering. Confirm the exact validated head and satisfy all GitHub-required checks and independent approvals. After merging, verify the raw public feed and the preview changelog.
+- Changes to this policy and changes outside the daily feed exception follow the normal manual review and merge process.
 
 ## Secrets and access
 
