@@ -2,6 +2,27 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "website-daily-000020261215",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.6.0",
+      "title": "Review notification devices and find your way to Signal",
+      "summary": "Your Suncoast account profile now shows your notification devices. The preview website also makes it easier to open Signal or start a trial.",
+      "released_at": "2026-12-16T04:46:29Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Review notification devices in your account profile",
+          "description": "Open Notification devices in your signed-in profile to see browsers registered to your verified email, along with the Suncoast site and last-seen date when available."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Open Signal from its preview product page",
+          "description": "Existing subscribers can open Signal directly from its product page on the preview website. The page also has a separate link for new customers to start a trial."
+        }
+      ]
+    },
+    {
       "slug": "website-preview-daily-0-5-1-000020261214",
       "product_key": "website",
       "product_label": "Suncoast Systems Website",
