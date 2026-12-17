@@ -2,6 +2,42 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "website-daily-000020261216",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "0.7.0",
+      "title": "Remove a notification device from your account",
+      "summary": "You can remove an individual notification device from your Suncoast profile. The preview website also has clearer navigation, more reliable status checks, and faster repeat loads of Updates.",
+      "released_at": "2026-12-17T04:42:28Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Remove an individual notification device",
+          "description": "Open Notification devices in your Suncoast profile and remove a browser you no longer use. Your other devices stay registered."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Find your way around the preview website",
+          "description": "The shared header on the preview website now links to Products, Updates, Community, and About in that order."
+        },
+        {
+          "type_key": "improvement",
+          "title": "See more reliable service status in preview",
+          "description": "The preview Status page checks the services that support Suncoast. It refreshes results about once a minute and handles brief check failures more reliably."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Load recent Updates faster in preview",
+          "description": "The preview homepage, Updates listing, and articles can reuse recent public Updates data. Your subscription status is still checked when the page loads."
+        },
+        {
+          "type_key": "fix",
+          "title": "Save notification preferences in preview",
+          "description": "Saving All devices in preview no longer shows a false error when a previously registered browser has been removed."
+        }
+      ]
+    },
+    {
       "slug": "website-daily-000020261215",
       "product_key": "website",
       "product_label": "Suncoast Systems Website",
