@@ -2,6 +2,27 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "signal-daily-000020261217",
+      "product_key": "signal",
+      "product_label": "Suncoast Signal",
+      "version": "0.2.0",
+      "title": "Run Signal workflows from saved findings and external tools",
+      "summary": "Signal can turn a saved finding into an evidence search and investigation. External tools can also start selected workflows with revocable integration credentials.",
+      "released_at": "2026-12-18T04:45:49Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Follow up on a saved finding",
+          "description": "Start a workflow from a saved finding, search your project for related evidence, and pass the matches into an investigation. Add a browser notification to know when the investigation finishes."
+        },
+        {
+          "type_key": "feature",
+          "title": "Connect external tools to selected workflows",
+          "description": "Create credentials scoped to specific workflows so an external tool can start runs and read their results through the Signal API. Revoke the credentials whenever you want to remove that access."
+        }
+      ]
+    },
+    {
       "slug": "website-daily-000020261216",
       "product_key": "website",
       "product_label": "Suncoast Systems Website",
