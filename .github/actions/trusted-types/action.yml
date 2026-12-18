@@ -1,0 +1,13 @@
+name: Check Trusted Types source compatibility
+description: Fail with file and line annotations on direct HTML injection APIs in browser modules.
+inputs:
+  browser-only:
+    description: Check JSX injection in every file instead of only explicit client components.
+    default: "true"
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        TRUSTED_TYPES_BROWSER_ONLY: ${{ inputs.browser-only }}
+      run: node "$GITHUB_ACTION_PATH/check.mjs" src
