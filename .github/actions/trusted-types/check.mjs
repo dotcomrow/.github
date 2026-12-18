@@ -37,7 +37,14 @@ function checkFile(path) {
     }
   }
 
+  const clientComponent = source.statements.some(statement => ts.isExpressionStatement(statement)
+    && ts.isStringLiteral(statement.expression) && statement.expression.text === "use client");
+
   function visit(node) {
+    if (ts.isJsxAttribute(node) && node.name.getText(source) === "dangerouslySetInnerHTML"
+      && (process.env.TRUSTED_TYPES_BROWSER_ONLY !== "false" || clientComponent)) {
+      report(node, "Browser modules should render JSX elements instead of raw HTML props.");
+    }
     if (ts.isBinaryExpression(node) && node.operatorToken.kind >= ts.SyntaxKind.FirstAssignment
         && node.operatorToken.kind <= ts.SyntaxKind.LastAssignment && rawProperties.has(memberName(node.left))) {
       report(node, "Use DOM construction, textContent or replaceChildren instead of writing raw HTML.");
