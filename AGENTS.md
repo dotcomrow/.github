@@ -12,6 +12,12 @@ This document is the organization-wide baseline for AI-assisted development. Rep
 - Report the exact commit, version, tests, deployment target and verified outcome. Distinguish code committed, image built, release created, deployment attempted and production verified. Never claim a successful deployment without evidence.
 - Preserve approval boundaries for destructive data changes, privileged access changes and other high-risk operations. Keep recovery/rollback procedures and durable data intact.
 
+## Browser security
+
+- Shared shell applications enforce Trusted Types in preview and production. Use DOM construction, `textContent`, or `replaceChildren` instead of passing HTML strings into browser DOM APIs.
+- Add the shared Trusted Types source check to browser module CI and publishing builds. An intentional policy must validate inputs within its specific trust boundary. Avoid general-purpose policies that pass through strings.
+- The source check catches common unsafe patterns. Use a browser with Trusted Types enforcement to validate startup and interactions that load dependencies or dynamic modules.
+
 ## Versions and container images
 
 - Use Semantic Versioning (MAJOR.MINOR.PATCH) for independently released software or packages. Maintain existing package/tag contracts and migration compatibility; distinguish a product's public release from an individual service or build identifier.

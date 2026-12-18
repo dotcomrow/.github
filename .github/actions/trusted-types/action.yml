@@ -1,0 +1,7 @@
+name: Check Trusted Types source compatibility
+description: Fail with file and line annotations on direct HTML injection APIs in browser modules.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: node "$GITHUB_ACTION_PATH/check.mjs" src
