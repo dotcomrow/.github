@@ -2,6 +2,27 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "signal-daily-000020261218",
+      "product_key": "signal",
+      "product_label": "Suncoast Signal",
+      "version": "0.3.0",
+      "title": "Send feedback from inside Signal",
+      "summary": "Send feedback, feature requests, and bug reports without leaving your Signal workspace. In Signal preview, the confirmation also gives you a way to enable browser notifications.",
+      "released_at": "2026-12-19T04:47:08Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Send feedback from your workspace",
+          "description": "Open Send feedback to share a suggestion, request a feature, report a bug, or raise a concern. Signal confirms that your message was sent and gives you a reference number."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Enable browser notifications from the feedback receipt in preview",
+          "description": "After sending feedback in Signal preview, you can register your current browser for Signal notifications if it is eligible and has not already been registered."
+        }
+      ]
+    },
+    {
       "slug": "signal-daily-000020261217",
       "product_key": "signal",
       "product_label": "Suncoast Signal",
