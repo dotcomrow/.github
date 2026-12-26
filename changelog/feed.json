@@ -2,6 +2,32 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "signal-daily-000020261225",
+      "product_key": "signal",
+      "product_label": "Suncoast Signal",
+      "version": "0.4.0",
+      "title": "Build visual research workflows in Signal",
+      "summary": "Connect research steps in Workflow Builder, inspect what each step produces, and use local AI to extract structured information from collected records.",
+      "released_at": "2026-12-26T04:45:49Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Connect filtering and grouping steps",
+          "description": "Start with collected project data or an earlier step. Filter or group records, then inspect the output and pass it into another step."
+        },
+        {
+          "type_key": "feature",
+          "title": "Configure local AI processing",
+          "description": "Choose which fields a step reads and define the labels or values it should extract. Evidence-backed steps can cite passages from the original records so you can check the results against their sources."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Track validated records and retries",
+          "description": "Follow a run one step at a time. See which records passed validation, which are being retried, and which need further review."
+        }
+      ]
+    },
+    {
       "slug": "signal-daily-000020261218",
       "product_key": "signal",
       "product_label": "Suncoast Signal",
