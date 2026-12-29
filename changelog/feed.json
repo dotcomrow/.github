@@ -2,6 +2,27 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "signal-daily-000020261228",
+      "product_key": "signal",
+      "product_label": "Suncoast Signal",
+      "version": "0.6.0",
+      "title": "See individual health checks inside Signal",
+      "summary": "Signal now reports seven individual health checks inside the app. The dedicated Signal status view in the sidebar was verified in Signal Preview.",
+      "released_at": "2026-12-29T04:45:57Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "See which services are affected",
+          "description": "Check each service separately and see when health was last checked. In Signal Preview, open Signal status from the sidebar to view the checks separately from your project data."
+        },
+        {
+          "type_key": "improvement",
+          "title": "Follow AI discovery links to the right site",
+          "description": "The Suncoast website and Signal now publish discovery links that point to their own site, so assistants and integrations can find the correct pages and resources."
+        }
+      ]
+    },
+    {
       "slug": "signal-daily-000020261227",
       "product_key": "signal",
       "product_label": "Suncoast Signal",
