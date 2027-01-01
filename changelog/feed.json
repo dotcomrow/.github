@@ -2,6 +2,32 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "website-daily-000020261231",
+      "product_key": "website",
+      "product_label": "Suncoast Systems Website",
+      "version": "1.0.0",
+      "title": "The Suncoast Systems website is live",
+      "summary": "The public website brings together product information, company updates, and live service status.",
+      "released_at": "2027-01-01T04:45:44Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Explore Signal and read company updates",
+          "description": "Visit the Signal product page to learn how it works or open Signal if you already use it. Browse Updates for product announcements and company news."
+        },
+        {
+          "type_key": "feature",
+          "title": "Check live service health",
+          "description": "Open Status to see current service health and when it was last checked."
+        },
+        {
+          "type_key": "improvement",
+          "title": "See your subscription status on the first load",
+          "description": "When the website recognizes your registered browser, it shows your subscription status with the initial page content."
+        }
+      ]
+    },
+    {
       "slug": "signal-daily-000020261228",
       "product_key": "signal",
       "product_label": "Suncoast Signal",
