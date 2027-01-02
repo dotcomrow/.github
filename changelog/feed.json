@@ -2,6 +2,42 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "signal-daily-000020270101",
+      "product_key": "signal",
+      "product_label": "Suncoast Signal",
+      "version": "0.7.0",
+      "title": "Start a 30-day Signal trial",
+      "summary": "Signal signup is open, with guidance after checkout while your workspace is prepared. The Suncoast website also adds support chat and refreshes public pages in the background.",
+      "released_at": "2027-01-02T04:45:34Z",
+      "changes": [
+        {
+          "type_key": "feature",
+          "title": "Sign up for Signal from the product page",
+          "description": "Start a 30-day trial. After checkout, wait for the welcome email while Signal prepares your access and workspace. The checkout page shows Open Suncoast Signal when setup is complete."
+        },
+        {
+          "type_key": "improvement",
+          "title": "See when access ends after cancellation",
+          "description": "Transactions shows the scheduled end date when you cancel a trial or paid subscription. Signal access continues through that date."
+        },
+        {
+          "type_key": "fix",
+          "title": "Stay signed out after reloading Signal",
+          "description": "Reloading Signal after you sign out keeps you signed out until you choose Sign in."
+        },
+        {
+          "type_key": "feature",
+          "title": "Chat with support from the website",
+          "description": "Choose Chat with support on the Suncoast website to open the support messenger."
+        },
+        {
+          "type_key": "performance",
+          "title": "Read Status while the page refreshes",
+          "description": "Public website pages keep their content available during background refreshes. The Status page shows the latest available system checks on the first load."
+        }
+      ]
+    },
+    {
       "slug": "website-daily-000020261231",
       "product_key": "website",
       "product_label": "Suncoast Systems Website",
